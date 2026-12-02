@@ -1,0 +1,2 @@
+# Qt Widgets and the Qt runtime from the official PySide6 distribution.
+PySide6-Essentials==6.11.3

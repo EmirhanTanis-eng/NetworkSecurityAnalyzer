@@ -1,0 +1,51 @@
+# Python, test and build outputs
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+build/
+dist/
+*.egg-info/
+node_modules/
+
+# Local credentials, data and output
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.p12
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+scanner.ini
+/reports/
+/exports/
+/data/
+*.log
+*.tmp
+*.bak
+
+# IDE and operating system
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Legacy local assets; sanitized examples are under app/resources/tour
+/Network_Security_Analyzer_Gelistirme_Raporu.docx
+/dashboard.png
+/new-scan.png
+/scan-progress.png
+/scan-results.png
+
